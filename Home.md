@@ -1,1 +1,1 @@
-Welcome to the obsidian wiki!
+[[8K live stream 開發筆記]]

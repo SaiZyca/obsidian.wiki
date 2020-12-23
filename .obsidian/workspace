@@ -1,0 +1,124 @@
+{
+  "main": {
+    "id": "1574fbb1dc02b9ce",
+    "type": "split",
+    "children": [
+      {
+        "id": "40721ac583b4ff3c",
+        "type": "leaf",
+        "dimension": 50.14814814814816,
+        "active": true,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "_home.md",
+            "mode": "source"
+          }
+        },
+        "group": "df6c95c9f29d6aca"
+      },
+      {
+        "id": "7e9cb94e762b4159",
+        "type": "leaf",
+        "dimension": 49.851851851851855,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "_home.md",
+            "mode": "preview"
+          }
+        },
+        "group": "df6c95c9f29d6aca"
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9014435fbcb8e6a7",
+    "type": "split",
+    "children": [
+      {
+        "id": "bb8e101a8f426442",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "75cc7298f6bbd935",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "3412eae13c0edba8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#test",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 205
+  },
+  "right": {
+    "id": "433b292428d7915d",
+    "type": "split",
+    "children": [
+      {
+        "id": "65d60e29b4046904",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dc1f4a8967757365",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "_home.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "6671f8dc83de35c1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 269
+  },
+  "lastOpenFiles": [
+    "_home.md",
+    "8K live stream 開發筆記.md",
+    "_MainIndex.md",
+    "VLC.md",
+    "RTSP.md",
+    "RTMP.md",
+    "rtsp-simple-server.md",
+    "Nvidia RTX 3080.md",
+    "_MainBook.md",
+    "8K live stream dev note.md"
+  ]
+}
