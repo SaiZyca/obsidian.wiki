@@ -6,29 +6,27 @@
       {
         "id": "40721ac583b4ff3c",
         "type": "leaf",
-        "dimension": 50.14814814814816,
         "active": true,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "_home.md",
+            "file": "_Sidebar.md",
             "mode": "source"
           }
         },
-        "group": "df6c95c9f29d6aca"
+        "group": "31589e43ddfe7aaa"
       },
       {
-        "id": "7e9cb94e762b4159",
+        "id": "64c5913ee1ef5890",
         "type": "leaf",
-        "dimension": 49.851851851851855,
         "state": {
           "type": "markdown",
           "state": {
-            "file": "_home.md",
+            "file": "_Sidebar.md",
             "mode": "preview"
           }
         },
-        "group": "df6c95c9f29d6aca"
+        "group": "31589e43ddfe7aaa"
       }
     ],
     "direction": "vertical"
@@ -84,12 +82,12 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_home.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               }
             }
           },
@@ -110,15 +108,15 @@
     "width": 269
   },
   "lastOpenFiles": [
-    "_home.md",
+    "_Sidebar.md",
+    "Home.md",
+    "WorkNote/8K live stream 開發筆記.md",
+    "tiddlers/rtsp-simple-server.md",
+    "tiddlers/AMD Ryzen9 5900.md",
+    "tiddlers/Insta360 Pro2.md",
     "8K live stream 開發筆記.md",
-    "_MainIndex.md",
-    "VLC.md",
-    "RTSP.md",
-    "RTMP.md",
-    "rtsp-simple-server.md",
-    "Nvidia RTX 3080.md",
-    "_MainBook.md",
-    "8K live stream dev note.md"
+    "OBS 直播與串流.md",
+    "OBS 直播與串流實做紀錄.md",
+    "tiddlers/NDI.md"
   ]
 }

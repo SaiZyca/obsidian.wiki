@@ -1,5 +1,5 @@
 ## 硬體配置
- [[Insta360 Pro2]]  
+[[Insta360 Pro2]]  
 [[AMD Ryzen9 5900]]  
 [[Nvidia RTX 3080]] 
 
